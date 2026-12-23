@@ -237,7 +237,7 @@ def process(model, path, outdir):
                                  min(big.width, int(x1 * big.width) + 4), min(big.height, int(y1 * big.height) + 4)))
                 near = "\n".join(clip(v.full, 160, 0) for v in page_units[max(0, k - 2):k + 3] if v.text)
                 f = model.ask("figure", FIGURE.format(lang=lang or "en", near=near), obj(
-                    decorative={"type": "boolean"}, alt={"type": "string", "maxLength": 600}), crop, 200)
+                    decorative={"type": "boolean"}, alt={"type": "string"}), crop, 200)
                 if f and f["decorative"]:
                     add("decorative", pno, f"image {pno + 1}.{k}", u.alt, "hidden")
                     u.role = "Artifact"
@@ -256,4 +256,5 @@ def process(model, path, outdir):
 if __name__ == "__main__":
     m = Model(sys.argv[1], sys.argv[2])
     for f in sys.argv[4:]:
-        process(m, f, sys.argv[3])
+        if not (Path(sys.argv[3]) / f"{Path(f).stem.removesuffix('_tagged')}_tagged.pdf").exists():  # resume
+            process(m, f, sys.argv[3])

@@ -1,0 +1,202 @@
+{
+ "h1_malware": {
+  "total": 9,
+  "structure": 8,
+  "counts": {
+   "tables": 3,
+   "headings": 3,
+   "furniture": 2,
+   "language": 1
+  },
+  "correct": {
+   "headings": [
+    0,
+    2
+   ],
+   "tables": [
+    0,
+    3
+   ],
+   "images": [
+    0,
+    0
+   ]
+  },
+  "order": [
+   19,
+   19
+  ],
+  "log": [
+   [
+    "tables",
+    "table not tagged as a table: Action"
+   ],
+   [
+    "headings",
+    "level H1, should be H2-3: 3.2 File and section features"
+   ],
+   [
+    "furniture",
+    "should be hidden: 5"
+   ],
+   [
+    "tables",
+    "table not tagged as a table: Data property"
+   ],
+   [
+    "headings",
+    "level H1, should be H2-3: 4.2 File features"
+   ],
+   [
+    "tables",
+    "table not tagged as a table: File feature class"
+   ],
+   [
+    "furniture",
+    "should be hidden: 8"
+   ],
+   [
+    "headings",
+    "false H1: 'Object property Range'"
+   ],
+   [
+    "language",
+    "language is ''"
+   ]
+  ]
+ },
+ "h2_concepts": {
+  "total": 9,
+  "structure": 6,
+  "counts": {
+   "furniture": 1,
+   "headings": 5,
+   "alt text": 1,
+   "title": 1,
+   "language": 1
+  },
+  "correct": {
+   "headings": [
+    0,
+    4
+   ],
+   "tables": [
+    0,
+    0
+   ],
+   "images": [
+    0,
+    1
+   ]
+  },
+  "order": [
+   28,
+   28
+  ],
+  "log": [
+   [
+    "furniture",
+    "should be hidden: arXiv:2301.00189v1"
+   ],
+   [
+    "headings",
+    "level H2, should be H1: Mapping Knowledge Representations to Concepts"
+   ],
+   [
+    "headings",
+    "P tagged H3: Lars Holmberg"
+   ],
+   [
+    "headings",
+    "level H4, should be H2: Abstract"
+   ],
+   [
+    "headings",
+    "level H3, should be H2: Introduction"
+   ],
+   [
+    "alt text",
+    "no description: 0.28,0.12 | diagram: neural network (label, representations) -> explication process -> domain expert (human understandable concepts)"
+   ],
+   [
+    "headings",
+    "level H3, should be H2: Background and foundational concepts"
+   ],
+   [
+    "title",
+    "title is ''"
+   ],
+   [
+    "language",
+    "language is ''"
+   ]
+  ]
+ },
+ "h3_trading": {
+  "total": 9,
+  "structure": 7,
+  "counts": {
+   "furniture": 3,
+   "headings": 3,
+   "tables": 1,
+   "title": 1,
+   "language": 1
+  },
+  "correct": {
+   "headings": [
+    0,
+    3
+   ],
+   "tables": [
+    0,
+    1
+   ],
+   "images": [
+    0,
+    0
+   ]
+  },
+  "order": [
+   12,
+   12
+  ],
+  "log": [
+   [
+    "furniture",
+    "should be hidden: arXiv:2301.00170v1"
+   ],
+   [
+    "headings",
+    "level H2, should be H1: DEMOCRATIZATION OF RETAIL TRADING"
+   ],
+   [
+    "headings",
+    "level H3, should be H2: ABSTRACT"
+   ],
+   [
+    "headings",
+    "level H3, should be H2: 1 Introduction"
+   ],
+   [
+    "furniture",
+    "should be hidden: Can WallStreetBets Outperform Investment Banks?"
+   ],
+   [
+    "tables",
+    "table not tagged as a table: Accuracy after"
+   ],
+   [
+    "furniture",
+    "should be hidden: 9"
+   ],
+   [
+    "title",
+    "title is ''"
+   ],
+   [
+    "language",
+    "language is ''"
+   ]
+  ]
+ }
+}
