@@ -1,0 +1,300 @@
+{
+ "g1_report": {
+  "failed_checks": 51,
+  "failed_rules": 4,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    47,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g2_newsletter": {
+  "failed_checks": 38,
+  "failed_rules": 5,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-22": [
+    1,
+    "Natural language for text in Alt attribute shall be determined"
+   ],
+   "7.2-34": [
+    32,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    3,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g3_tables": {
+  "failed_checks": 61,
+  "failed_rules": 4,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    57,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g4_images": {
+  "failed_checks": 21,
+  "failed_rules": 5,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-22": [
+    4,
+    "Natural language for text in Alt attribute shall be determined"
+   ],
+   "7.2-34": [
+    13,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g5_leaflet_es": {
+  "failed_checks": 36,
+  "failed_rules": 4,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    31,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    3,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "h1_malware": {
+  "failed_checks": 207,
+  "failed_rules": 3,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    205,
+    "Natural language for text in page content shall be determined"
+   ]
+  }
+ },
+ "h2_concepts": {
+  "failed_checks": 320,
+  "failed_rules": 5,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-22": [
+    1,
+    "Natural language for text in Alt attribute shall be determined"
+   ],
+   "7.2-34": [
+    316,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "h3_trading": {
+  "failed_checks": 143,
+  "failed_rules": 4,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    140,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "r1_doj_rule": {
+  "failed_checks": 316,
+  "failed_rules": 3,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    314,
+    "Natural language for text in page content shall be determined"
+   ]
+  }
+ },
+ "r2_noaa_limits": {
+  "failed_checks": 155,
+  "failed_rules": 3,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    153,
+    "Natural language for text in page content shall be determined"
+   ]
+  }
+ },
+ "r3_osha_notice": {
+  "failed_checks": 80,
+  "failed_rules": 3,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.2-34": [
+    78,
+    "Natural language for text in page content shall be determined"
+   ]
+  }
+ },
+ "r4_logic_mill": {
+  "failed_checks": 327,
+  "failed_rules": 7,
+  "rules": {
+   "7.1-10": [
+    1,
+    "The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key,"
+   ],
+   "7.1-8": [
+    1,
+    "The Catalog dictionary of a conforming file shall contain the Metadata key whose value is a metadata stream as"
+   ],
+   "7.18.3-1": [
+    1,
+    "Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value sh"
+   ],
+   "7.2-22": [
+    1,
+    "Natural language for text in Alt attribute shall be determined"
+   ],
+   "7.2-24": [
+    1,
+    "Natural language in the Contents entry for annotations shall be determined"
+   ],
+   "7.2-34": [
+    321,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "r5_hair_disease": {
+  "failed_checks": 581,
+  "failed_rules": 5,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.1-9": [
+    1,
+    "The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recom"
+   ],
+   "7.2-22": [
+    3,
+    "Natural language for text in Alt attribute shall be determined"
+   ],
+   "7.2-34": [
+    572,
+    "Natural language for text in page content shall be determined"
+   ],
+   "7.21.4.1-1": [
+    4,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "model": "8b.gguf",
+ "pages": 1,
+ "seconds": 219,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "untitled",
+   "new": "Swimming Pool Prices and Hours",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Hours change on public holidays.",
+   "old": "Caption",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "All prices are in euros.",
+   "old": "H3",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Figures come from the turnstile counters.",
+   "old": "Caption",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "table headers",
+   "page": 1,
+   "where": "Season 2024 2025 Adults Children Adults  ... Season 2024 2025 Adults Children Adults Children Spring 4,100 2,300 4,450 2,610 Summer 9,800 8,750 10,200 9,020 Autumn 3,900 2,050 4,020 2,200",
+   "old": "first row [True, True, True]",
+   "new": {
+    "header_rows": 2,
+    "row_headers": false
+   },
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 28.0,
+   "raw": "{\"title\": \"Swimming Pool Prices and Hours\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 154.9,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"H2\", \"3\": \"P\", \"5\": \"H2\", \"6\": \"P\", \"7\": \"P\", \"8\": \"H2\", \"10\": \"P\"}, \"order_ok\": true, \"order\": []}",
+   "valid": true
+  },
+  {
+   "kind": "table",
+   "seconds": 16.0,
+   "raw": "{\"header_rows\": 1, \"row_headers\": false}",
+   "valid": true
+  },
+  {
+   "kind": "table",
+   "seconds": 19.7,
+   "raw": "{\"header_rows\": 2, \"row_headers\": false}",
+   "valid": true
+  }
+ ]
+}

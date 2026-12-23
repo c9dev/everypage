@@ -1,0 +1,81 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 666,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "Logic Mill – A Knowledge Navigation System",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Munich, Germany Email: { sebastian.erhardt, mainak.ghosh, erik.buunk,  ... tmar.harhoff } @ip.mpg.de",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "5",
+   "old": "P",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "table headers",
+   "page": 2,
+   "where": "Purely database with own documents Retri ... Purely database with own documents Retrieval Document, Documents searchDocuments encodeDocument, encodeDocuments Calculation similarityCalculation encodeDocumentAndSimilarityCalculation NN Search SimilaritySearch embedDocumentAndSimilaritySearch",
+   "old": "first row [True, True, True]",
+   "new": {
+    "header_rows": 1,
+    "row_headers": true
+   },
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 106.9,
+   "raw": "{\"title\": \"Logic Mill – A Knowledge Navigation System\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 220.9,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"P\", \"3\": \"P\", \"4\": \"P\", \"5\": \"H2\", \"6\": \"P\", \"7\": \"H3\", \"8\": \"P\", \"9\": \"P\", \"10\": \"P\", \"11\": \"P\", \"12\": \"P\", \"13\": \"P\", \"14\": \"P\", \"15\": \"P\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 322.9,
+   "raw": "{\"roles\": {\"1\": \"P\", \"2\": \"P\", \"3\": \"P\", \"4\": \"P\", \"5\": \"P\", \"6\": \"Caption\", \"8\": \"H3\", \"9\": \"LI\", \"10\": \"P\", \"11\": \"LI\", \"12\": \"P\", \"13\": \"P\", \"14\": \"P\", \"15\": \"LI\", \"16\": \"P\", \"17\": \"LI\", \"18\": \"P\", \"19\": \"H3\", \"20\": \"LI\", \"21\": \"P\", \"22\": \"LI\", \"23\": \"P\", \"24\": \"H3\", \"25\": \"P\", \"26\": \"P\", \"27\": \"LI\", \"28\": \"LI\", \"29\": \"Artifact\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]}",
+   "valid": true
+  },
+  {
+   "kind": "table",
+   "seconds": 15.2,
+   "raw": "{\"header_rows\": 1, \"row_headers\": true}",
+   "valid": true
+  }
+ ]
+}

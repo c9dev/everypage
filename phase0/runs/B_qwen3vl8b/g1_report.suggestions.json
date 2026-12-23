@@ -1,0 +1,99 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 346,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "untitled",
+   "new": "Street Trees in Riverton",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "2.1 Condition",
+   "old": "LI",
+   "new": "H3",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Inspectors gave each tree one of three grades. The main causes of poor grades were:",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "2.2 Species",
+   "old": "LI",
+   "new": "H3",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "New planting should include at least eight species in every ward.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "3 .1 Cost",
+   "old": "LI",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 2,
+   "where": "The work is expected to cost 412,000 euros over two years.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 29.0,
+   "raw": "{\"title\": \"Street Trees in Riverton\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 184.4,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"P\", \"3\": \"H2\", \"4\": \"P\", \"5\": \"P\", \"6\": \"H2\", \"7\": \"H3\", \"8\": \"P\", \"9\": \"LI\", \"10\": \"LI\", \"11\": \"LI\", \"12\": \"H3\", \"13\": \"P\", \"14\": \"P\", \"15\": \"P\"}, \"order_ok\": true, \"order\": []}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 132.1,
+   "raw": "{\"roles\": {\"1\": \"H2\", \"2\": \"P\", \"3\": \"LI\", \"4\": \"LI\", \"5\": \"LI\", \"6\": \"H2\", \"7\": \"P\"}, \"order_ok\": true, \"order\": []}",
+   "valid": true
+  }
+ ]
+}

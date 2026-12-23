@@ -1,0 +1,184 @@
+{
+ "g1_report": {
+  "failed_checks": 3,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g2_newsletter": {
+  "failed_checks": 4,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    3,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g3_tables": {
+  "failed_checks": 3,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g4_images": {
+  "failed_checks": 3,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    2,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "g5_leaflet_es": {
+  "failed_checks": 4,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    3,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "h1_malware": {
+  "failed_checks": 2,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.4.2-1": [
+    1,
+    "For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags sha"
+   ]
+  }
+ },
+ "h2_concepts": {
+  "failed_checks": 3,
+  "failed_rules": 3,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ],
+   "7.4.2-1": [
+    1,
+    "For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags sha"
+   ]
+  }
+ },
+ "h3_trading": {
+  "failed_checks": 3,
+  "failed_rules": 3,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ],
+   "7.4.2-1": [
+    1,
+    "For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags sha"
+   ]
+  }
+ },
+ "r1_doj_rule": {
+  "failed_checks": 1,
+  "failed_rules": 1,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ]
+  }
+ },
+ "r2_noaa_limits": {
+  "failed_checks": 1,
+  "failed_rules": 1,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ]
+  }
+ },
+ "r3_osha_notice": {
+  "failed_checks": 1,
+  "failed_rules": 1,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ]
+  }
+ },
+ "r4_logic_mill": {
+  "failed_checks": 3,
+  "failed_rules": 3,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.18.3-1": [
+    1,
+    "Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value sh"
+   ],
+   "7.21.4.1-1": [
+    1,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ },
+ "r5_hair_disease": {
+  "failed_checks": 5,
+  "failed_rules": 2,
+  "rules": {
+   "5-1": [
+    1,
+    "The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extensio"
+   ],
+   "7.21.4.1-1": [
+    4,
+    "The font programs for all fonts used for rendering within a conforming file shall be embedded within that file"
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "model": "8b.gguf",
+ "pages": 1,
+ "seconds": 288,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "untitled",
+   "new": "Green Lane Garden News",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "After two years of fundraising, the greenhouse opened on 12 April. Mor ... ty people came to see it.",
+   "old": "Caption",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "The garden on opening day.",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 1,
+   "where": "image 1.4",
+   "old": "image 1",
+   "new": "Illustration of a red house with a brown roof and door, two green trees, and a yellow sun against a blue sky. Represents the garden on opening day of the new greenhouse.",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 24.5,
+   "raw": "{\"title\": \"Green Lane Garden News\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 197.3,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"P\", \"3\": \"H2\", \"4\": \"P\", \"6\": \"Caption\", \"7\": \"P\", \"8\": \"H2\", \"9\": \"P\", \"10\": \"H2\", \"11\": \"P\", \"12\": \"P\", \"13\": \"H2\", \"14\": \"P\", \"15\": \"H3\", \"16\": \"LI\", \"17\": \"LI\", \"18\": \"LI\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 66.0,
+   "raw": "{\"decorative\": false, \"alt\": \"Illustration of a red house with a brown roof and door, two green trees, and a yellow sun against a blue sky. Represents the garden on opening day of the new greenhouse.\"}",
+   "valid": true
+  }
+ ]
+}

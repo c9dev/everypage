@@ -1,0 +1,99 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 244,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "Can Reddit’s WallStreetBets Outperform Investment Banks?",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "arXiv:2301.00170v1 [q-fin.ST] 31 Dec 2022",
+   "old": "H1",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "D EMOCRATIZATION OF R ETAIL T RADING : C AN R EDDIT ’ S W ALL S TREET  ... ESTMENT B ANK A NALYSTS ?",
+   "old": "H2",
+   "new": "H1",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "Can WallStreetBets Outperform Investment Banks?",
+   "old": "P",
+   "new": "H1",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "Table 1: Average accuracy and price performance of buy signals from WS ... moving average condition)",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "Price Performance of Investment Signals. In our second metric, the pri ... d have achieved similarly",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "9",
+   "old": "P",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 86.7,
+   "raw": "{\"title\": \"Can Reddit’s WallStreetBets Outperform Investment Banks?\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 81.5,
+   "raw": "{\"roles\": {\"1\": \"Artifact\", \"2\": \"H1\", \"3\": \"P\", \"4\": \"+\", \"5\": \"P\", \"6\": \"+\", \"7\": \"H3\", \"8\": \"P\", \"9\": \"P\", \"10\": \"H3\", \"11\": \"P\", \"12\": \"P\"}, \"order_ok\": false, \"order\": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 75.5,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"Caption\", \"3\": \"P\", \"4\": \"P\", \"5\": \"P\", \"6\": \"P\", \"7\": \"H2\", \"8\": \"Artifact\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7, 8]}",
+   "valid": true
+  }
+ ]
+}

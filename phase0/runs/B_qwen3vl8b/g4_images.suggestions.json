@@ -1,0 +1,126 @@
+{
+ "model": "8b.gguf",
+ "pages": 1,
+ "seconds": 342,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "untitled",
+   "new": "Library Services Review",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Figure 1. Visits to each branch in 2025.",
+   "old": "LI",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "How membership works",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Figure 2. The membership process.",
+   "old": "LI",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "decorative",
+   "page": 1,
+   "where": "image 1.1",
+   "old": "image 1",
+   "new": "hidden",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 1,
+   "where": "image 1.4",
+   "old": "image 2",
+   "new": "Bar chart showing library visits by branch in 2025 (thousands). Central: 84, Harbour: 52, Northside: 37, Mill Road: 61.",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 1,
+   "where": "image 1.8",
+   "old": "image 3",
+   "new": "Flowchart showing the membership process: Apply online → Staff review → Decision letter → Appeal (30 days).",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 1,
+   "where": "image 1.12",
+   "old": "image 4",
+   "new": "A simple illustration of a red house with a brown roof, two green trees, and a yellow sun against a blue sky, representing a summer setting.",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 17.6,
+   "raw": "{\"title\": \"Library Services Review\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 154.4,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"3\": \"H2\", \"4\": \"P\", \"6\": \"Caption\", \"7\": \"H2\", \"8\": \"P\", \"10\": \"Caption\", \"11\": \"H2\", \"12\": \"Caption\"}, \"order_ok\": true, \"order\": []}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 17.8,
+   "raw": "{\"decorative\": true, \"alt\": \"\"}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 76.4,
+   "raw": "{\"decorative\": false, \"alt\": \"Bar chart showing library visits by branch in 2025 (thousands). Central: 84, Harbour: 52, Northside: 37, Mill Road: 61.\"}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 34.1,
+   "raw": "{\"decorative\": false, \"alt\": \"Flowchart showing the membership process: Apply online → Staff review → Decision letter → Appeal (30 days).\"}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 41.7,
+   "raw": "{\"decorative\": false, \"alt\": \"A simple illustration of a red house with a brown roof, two green trees, and a yellow sun against a blue sky, representing a summer setting.\"}",
+   "valid": true
+  }
+ ]
+}

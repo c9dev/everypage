@@ -1,0 +1,153 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 479,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "Forging Machines Standard; Extension of the Office of Management and Budget’s (OMB) Approval of Information Collection (Paperwork) Requirements",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Federal Register on 04/12/2024 and available online at",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "https://federalregister.gov/d/2024-07742 , and on https://govinfo.gov",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Occupational Safety and Health Administration",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "[Docket No. OSHA-2011-0064]",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Forging Machines Standard; Extension of the Office of Management and B ...  (Paperwork) Requirements",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "AGENCY : Occupational Safety and Health Administration (OSHA), Labor.  ... uest for public comments.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "SUMMARY : OSHA solicits public comments concerning the proposal to ext ... IN THE FEDERAL REGISTER].",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "ADDRESSES:",
+   "old": "part of the block before",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "https://www.regulations.gov index; however, some information (e.g., co ... ating docket submissions.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 2,
+   "where": "FOR FURTHER INFORMATION CONTACT : Seleda Perryman, Directorate of Stan ... telephone (202) 693-2222.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 2,
+   "where": "SUPPLEMENTARY INFORMATION :",
+   "old": "part of the block before",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "I. Background",
+   "old": "H1",
+   "new": "H3",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 97.5,
+   "raw": "{\"title\": \"Forging Machines Standard; Extension of the Office of Management and Budget’s (OMB) Approval of Information Collection (Paperwork) Requirements\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 220.2,
+   "raw": "{\"roles\": {\"1\": \"P\", \"2\": \"P\", \"3\": \"P\", \"4\": \"H1\", \"5\": \"P\", \"6\": \"P\", \"7\": \"P\", \"8\": \"P\", \"9\": \"P\", \"10\": \"P\", \"11\": \"H2\", \"12\": \"P\", \"13\": \"P\", \"14\": \"P\", \"15\": \"P\"}, \"order_ok\": false, \"order\": [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 160.6,
+   "raw": "{\"roles\": {\"1\": \"P\", \"2\": \"P\", \"3\": \"P\", \"4\": \"H2\", \"5\": \"H3\", \"6\": \"P\", \"7\": \"P\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7]}",
+   "valid": true
+  }
+ ]
+}

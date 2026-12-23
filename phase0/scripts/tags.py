@@ -311,9 +311,17 @@ def write(pdf, units, out, title=None, lang=None):
         if u.role == "Artifact":
             artifacts.update(u.marks + u.label)
         elif u.role == "Table":
-            for r in u.rows:
+            top = 0
+            while top < len(u.rows) and all(c[0] for c in u.rows[top]):
+                top += 1
+            for ri, r in enumerate(u.rows):
                 for head, *_, c in r:
+                    was = c.S == Name.TH
                     c.S = Name.TH if head else Name.TD
+                    if head and not was:
+                        scope = Dictionary(O=Name.Table, Scope=Name.Column if ri < top else Name.Row)
+                        old = c.get("/A")
+                        c.A = scope if old is None else Array([*(old if isinstance(old, Array) else [old]), scope])
             keep(u.element, doc)
         elif u.role == "LI":
             if lst is None:

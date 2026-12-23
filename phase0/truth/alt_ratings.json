@@ -1,0 +1,10 @@
+{
+ "Illustration of a red house with a brown roof and door, two green trees, and a yellow sun against a blue sky. Represents the garden on opening day of the new greenhouse.": "usable",
+ "Bar chart showing library visits by branch in 2025 (thousands). Central: 84, Harbour: 52, Northside: 37, Mill Road: 61.": "usable",
+ "Flowchart showing the membership process: Apply online → Staff review → Decision letter → Appeal (30 days).": "usable",
+ "A simple illustration of a red house with a brown roof, two green trees, and a yellow sun against a blue sky, representing a summer setting.": "usable",
+ "Grid of nine images showing scalp conditions: Alopecia (bare patches), Psoriasis (scaly patches), and Folliculitis (inflamed hair follicles). Labels identify each condition.": "usable",
+ "Diagram of a Convolutional Neural Network (CNN) model with input, three convolutional and max-pooling layers, dropout, flattening, and fully-connected output layers for image classification.": "usable",
+ "Line chart showing training and validation loss over 50 epochs. Training loss (yellow) decreases steadily, while validation loss (red) fluctuates and stabilizes around 0.25.": "edit",
+ "Diagram showing a neural network transforming label and representation data through an explication process into human understandable concepts for a domain expert.": "edit"
+}

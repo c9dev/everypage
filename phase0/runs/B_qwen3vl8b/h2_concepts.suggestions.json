@@ -1,0 +1,105 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 445,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "Mapping Knowledge Representations to Concepts: A Review and New Perspectives",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "arXiv:2301.00189v1 [cs.AI] 31 Dec 2022",
+   "old": "H1",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Mapping Knowledge Representations to Concepts: A Review and New Perspectives",
+   "old": "H2",
+   "new": "H1",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Lars Holmberg, 1* Paul Davidsson, 1 Per Linde 2",
+   "old": "H3",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 2,
+   "where": "entity to refer to kind instances that are concrete par\u0002ticulars exist ... ce. For example, the kind",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 2,
+   "where": "concept ZEBRA can be explicated and refined by connecting it to the su ... cturing ZEBRAs correctly.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 2,
+   "where": "image 2.0",
+   "old": "image 1",
+   "new": "Diagram showing a neural network transforming label and representation data through an explication process into human understandable concepts for a domain expert.",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 67.5,
+   "raw": "{\"title\": \"Mapping Knowledge Representations to Concepts: A Review and New Perspectives\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 160.5,
+   "raw": "{\"roles\": {\"1\": \"Artifact\", \"2\": \"H1\", \"3\": \"H2\", \"4\": \"P\", \"5\": \"H4\", \"6\": \"P\", \"7\": \"H3\", \"8\": \"P\", \"9\": \"P\", \"10\": \"P\", \"11\": \"P\", \"12\": \"P\", \"13\": \"P\", \"14\": \"P\", \"15\": \"P\", \"16\": \"P\", \"17\": \"P\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 175.3,
+   "raw": "{\"roles\": {\"2\": \"Caption\", \"3\": \"P\", \"4\": \"P\", \"5\": \"P\", \"6\": \"P\", \"7\": \"LI\", \"8\": \"LI\", \"9\": \"P\", \"10\": \"P\", \"11\": \"P\", \"12\": \"H3\", \"13\": \"P\", \"14\": \"P\", \"15\": \"P\", \"16\": \"P\", \"17\": \"P\", \"18\": \"P\", \"19\": \"P\"}, \"order_ok\": false, \"order\": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 41.6,
+   "raw": "{\"decorative\": false, \"alt\": \"Diagram showing a neural network transforming label and representation data through an explication process into human understandable concepts for a domain expert.\"}",
+   "valid": true
+  }
+ ]
+}

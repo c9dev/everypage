@@ -1,0 +1,198 @@
+{
+ "model": "8b.gguf",
+ "pages": 2,
+ "seconds": 872,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "Hair Disease Detection Using Convolutional Neural Networks",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "en",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "A. Data Collection",
+   "old": "LI",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "The most challenging part of using visual images for",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "TABLE I: I MAGES PER DISEASE Disease Quantity",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "Fig. 1. Image subset of each disease category .",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "B. Device",
+   "old": "LI",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "The research was conducted on Dell Latitude 5520",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "DOI: http://dx.doi.org/10.24018/ej compute .YEAR.VOL.ISSUE.ID Vol X | Issue Y | Month Year 3",
+   "old": "P",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 1,
+   "where": "image 1.16",
+   "old": "image 1",
+   "new": "Grid of nine images showing scalp conditions: Alopecia (bare patches), Psoriasis (scaly patches), and Folliculitis (inflamed hair follicles). Labels identify each condition.",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "Fig. 5 . Neural Network Model.",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "VI. RESULTS",
+   "old": "H1",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "TABLE I I : HYPERPARAMETERS OF CNN MODEL Hyperparameters Values Batch Size 16",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "Fig. 6 . Training and Validation loss for CNN.",
+   "old": "P",
+   "new": "Caption",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 2,
+   "where": "DOI: http://dx.doi.org/10.24018/ej compute .YEAR.VOL.ISSUE.ID Vol X | Issue Y | Month Year 5",
+   "old": "P",
+   "new": "Artifact",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 2,
+   "where": "image 2.2",
+   "old": "image 2",
+   "new": "Diagram of a Convolutional Neural Network (CNN) model with input, three convolutional and max-pooling layers, dropout, flattening, and fully-connected output layers for image classification.",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "alt text",
+   "page": 2,
+   "where": "image 2.12",
+   "old": "image 3",
+   "new": "Line chart showing training and validation loss over 50 epochs. Training loss (yellow) decreases steadily, while validation loss (red) fluctuates and stabilizes around 0.25.",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 97.7,
+   "raw": "{\"title\": \"Hair Disease Detection Using Convolutional Neural Networks\", \"language\": \"en\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 222.9,
+   "raw": "{\"roles\": {\"1\": \"P\", \"2\": \"P\", \"3\": \"P\", \"4\": \"P\", \"5\": \"P\", \"6\": \"H1\", \"7\": \"H2\", \"8\": \"P\", \"9\": \"P\", \"10\": \"Caption\", \"11\": \"P\", \"12\": \"P\", \"13\": \"Caption\", \"14\": \"P\", \"15\": \"H2\", \"16\": \"P\", \"18\": \"P\", \"19\": \"Artifact\"}, \"order_ok\": false, \"order\": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19]}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 116.1,
+   "raw": "{\"decorative\": false, \"alt\": \"Grid of nine images showing scalp conditions: Alopecia (bare patches), Psoriasis (scaly patches), and Folliculitis (inflamed hair follicles). Labels identify each condition.\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 2",
+   "seconds": 198.6,
+   "raw": "{\"roles\": {\"1\": \"P\", \"2\": \"P\", \"4\": \"Caption\", \"5\": \"P\", \"6\": \"P\", \"7\": \"H2\", \"8\": \"P\", \"9\": \"Caption\", \"10\": \"P\", \"11\": \"P\", \"12\": \"P\", \"14\": \"Caption\", \"15\": \"Artifact\"}, \"order_ok\": false, \"order\": [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15]}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 139.0,
+   "raw": "{\"decorative\": false, \"alt\": \"Diagram of a Convolutional Neural Network (CNN) model with input, three convolutional and max-pooling layers, dropout, flattening, and fully-connected output layers for image classification.\"}",
+   "valid": true
+  },
+  {
+   "kind": "figure",
+   "seconds": 96.8,
+   "raw": "{\"decorative\": false, \"alt\": \"Line chart showing training and validation loss over 50 epochs. Training loss (yellow) decreases steadily, while validation loss (red) fluctuates and stabilizes around 0.25.\"}",
+   "valid": true
+  }
+ ]
+}

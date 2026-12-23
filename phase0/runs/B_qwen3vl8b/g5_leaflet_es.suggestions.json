@@ -1,0 +1,102 @@
+{
+ "model": "8b.gguf",
+ "pages": 1,
+ "seconds": 207,
+ "suggestions": [
+  {
+   "type": "title",
+   "page": 1,
+   "where": "document",
+   "old": "untitled",
+   "new": "Ayudas para el alquiler",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "language",
+   "page": 1,
+   "where": "document",
+   "old": "",
+   "new": "es",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "QUIÉN PUEDE SOLICITARLA",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "«Con esta ayuda pude quedarme en mi barrio.»",
+   "old": "H2",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "DOCUMENTOS NECESARIOS",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Con la solicitud hay que presentar:",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "CÓMO PRESENTAR LA SOLICITUD",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "role",
+   "page": 1,
+   "where": "CONTACTO",
+   "old": "P",
+   "new": "H2",
+   "model": "8b.gguf",
+   "decision": null
+  },
+  {
+   "type": "split",
+   "page": 1,
+   "where": "Oficina de Vivienda, plaza Mayor 3. Teléfono 900 000 000.",
+   "old": "part of the block before",
+   "new": "P",
+   "model": "8b.gguf",
+   "decision": null
+  }
+ ],
+ "calls": [
+  {
+   "kind": "meta",
+   "seconds": 23.7,
+   "raw": "{\"title\": \"Ayudas para el alquiler\", \"language\": \"es\"}",
+   "valid": true
+  },
+  {
+   "kind": "page 1",
+   "seconds": 183.6,
+   "raw": "{\"roles\": {\"1\": \"H1\", \"2\": \"P\", \"3\": \"H2\", \"4\": \"P\", \"5\": \"P\", \"6\": \"H2\", \"7\": \"P\", \"8\": \"LI\", \"9\": \"LI\", \"10\": \"LI\", \"11\": \"H2\", \"12\": \"LI\", \"13\": \"LI\", \"14\": \"LI\", \"15\": \"P\", \"16\": \"H2\", \"17\": \"P\"}, \"order_ok\": true, \"order\": []}",
+   "valid": true
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 """B: ask a local vision model for changes to an auto-tagged PDF.
 
 suggest.py MODEL.gguf MMPROJ.gguf OUTDIR TAGGED.pdf...
+suggest.py --replay SAVED_DIR OUTDIR TAGGED.pdf...   rebuilds from saved answers, no model needed
 Writes OUTDIR/<name>.suggestions.json (every suggestion, old and new value) and
 OUTDIR/<name>_tagged.pdf with all suggestions applied, as if a reviewer accepted everything.
 """
@@ -86,6 +87,20 @@ class Model:
         except (json.JSONDecodeError, jsonschema.ValidationError) as e:
             entry.update(valid=False, error=str(e)[:200])  # discarded, never applied
             return None
+
+
+class Replay:
+    """Feeds back the answers saved in a suggestions file, to rebuild results without the model."""
+
+    def __init__(self, saved):
+        d = json.loads(Path(saved).read_text())
+        self.name, self.old, self.log = d["model"], iter(d["calls"]), []
+
+    def ask(self, kind, prompt, schema, image=None, max_tokens=0):
+        c = next(self.old)
+        assert c["kind"] == kind, (c["kind"], kind)
+        self.log.append(c)
+        return json.loads(c["raw"]) if c["valid"] else None
 
 
 def obj(**props):
@@ -254,6 +269,11 @@ def process(model, path, outdir):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--replay":
+        for f in sys.argv[4:]:
+            name = Path(f).stem.removesuffix("_tagged")
+            process(Replay(Path(sys.argv[2]) / f"{name}.suggestions.json"), f, sys.argv[3])
+        sys.exit()
     m = Model(sys.argv[1], sys.argv[2])
     for f in sys.argv[4:]:
         if not (Path(sys.argv[3]) / f"{Path(f).stem.removesuffix('_tagged')}_tagged.pdf").exists():  # resume
