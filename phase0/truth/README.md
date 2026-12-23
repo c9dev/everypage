@@ -22,3 +22,5 @@ looked at. One file per document, blocks in correct reading order.
 | `~` prefix | position in the reading order is not scored (floats, footnotes) |
 
 Text is only the start of the block; matching ignores case, spaces and punctuation.
+
+Files `h1` to `h3` are a holdout set, picked and answered after the AI prompt was frozen.

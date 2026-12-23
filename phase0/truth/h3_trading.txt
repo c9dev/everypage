@@ -1,0 +1,21 @@
+title: Democratization of Retail Trading
+lang: en
+@1
+ART arXiv:2301.00170v1
+H1 DEMOCRATIZATION OF RETAIL TRADING
+P Tolga Buz
+~P Gerard de Melo
+H2 ABSTRACT
+P The recent hype around Reddit
+P Keywords Web mining
+H2 1 Introduction
+P The WallStreetBets (WSB) online
+P Reddit communities like
+@2
+ART Can WallStreetBets Outperform Investment Banks?
+CAP Table 1: Average accuracy and price
+TABLE 23x7 hr=2 hc=1 | Accuracy after
+P Accuracy of Buy Signals. An analysis
+P While this metric does not reflect
+P Price Performance of Investment
+ART 9

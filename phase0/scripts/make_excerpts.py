@@ -10,6 +10,10 @@ SRC = {
     "r3_osha_notice": ("2024-07742.pdf", [1, 2]),
     "r4_logic_mill": ("2301.00200v1.pdf", [1, 5]),
     "r5_hair_disease": ("2301.00122v1.pdf", [3, 5]),
+    # holdout: chosen after the AI prompt was frozen
+    "h1_malware": ("2301.00153v1.pdf", [5, 8]),
+    "h2_concepts": ("2301.00189v1.pdf", [1, 2]),
+    "h3_trading": ("2301.00170v1.pdf", [1, 9]),
 }
 
 

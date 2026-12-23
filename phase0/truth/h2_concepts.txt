@@ -1,0 +1,38 @@
+title: Mapping Knowledge Representations to Concepts
+lang: en
+@1
+ART arXiv:2301.00189v1
+H1 Mapping Knowledge Representations to Concepts
+P Lars Holmberg
+H2 Abstract
+P The success of neural networks
+H2 Introduction
+P Digitalisation influences all parts
+P Explanations, typically answering
+~P This work was partially financed
+~P Copyright © 2022, Association
+P We here view contemporary ML
+P The human capability to generalise
+P Human understanding and trust
+P Our approach towards understanding
+P We use Hilton's (1990) definition
+P Additionally, the need for an explanation
+~P 1 The output from an ML system
+@2
+~FIG 0.28,0.12 | diagram: neural network (label, representations) -> explication process -> domain expert (human understandable concepts)
+~CAP Figure 1: Approach to explainability
+P who gives the explanation
+P We then aim towards a situation
+P Figure 1 is an overview covering
+P Focus in the work presented here
+LI How do current methods extract
+LI Can Deductive-Nomological
+P We answer the first question
+P The rest of the article is as follows
+P are then deepened using our
+H2 Background and foundational concepts
+P In this work we envision
+P According to Murphy (2016)
+P This then implies that the domain
+P For the work presented here, we
+P We use kind-related to refer
