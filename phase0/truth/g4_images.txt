@@ -1,0 +1,16 @@
+title: Library Services Review
+lang: en
+@1
+H1 Library Services Review
+FIGART 0.5,0.12
+H2 Visits
+P Visits rose at every branch
+FIG 0.47,0.34 | bar chart of library visits 2025 in thousands: Central 84, Harbour 52, Northside 37, Mill Road 61
+CAP Figure 1. Visits to each branch
+H2 How membership works
+P Most applications are decided
+FIG 0.48,0.64 | flow: apply online, staff review, decision letter, appeal (30 days)
+CAP Figure 2. The membership process
+H2 Summer reading
+P The summer programme takes place
+FIG 0.44,0.85 | red house with a dark roof, two trees, sun, grass

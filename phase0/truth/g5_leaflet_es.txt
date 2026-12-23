@@ -1,0 +1,20 @@
+title: Ayudas para el alquiler
+lang: es
+@1
+H1 Ayudas para el alquiler
+P/H Guía para solicitantes
+H2 QUIÉN PUEDE SOLICITARLA
+P Pueden pedir la ayuda
+~P «Con esta ayuda pude quedarme
+H2 DOCUMENTOS NECESARIOS
+P Con la solicitud hay que presentar
+LI documento de identidad
+LI contrato de alquiler
+LI última declaración
+H2 CÓMO PRESENTAR LA SOLICITUD
+LI Rellene el formulario
+LI Adjunte los documentos
+LI Guarde el justificante
+P Importante: el plazo termina
+H2 CONTACTO
+P Oficina de Vivienda

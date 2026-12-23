@@ -1,0 +1,39 @@
+title: -
+lang: en
+@1
+ART European Journal of Information
+ART RESEARCH ARTICLE
+P extracted from the images: texture
+P Another study [19] proposed
+P Related work [20] was performed
+P Overall, we observed very few
+P algorithm on hair disease images
+H1-2 IV. DATA DESCRIPTION & DEVICE
+H2-3 A. Data Collection
+P The most challenging part
+~CAP TABLE I: IMAGES PER DISEASE
+~TABLE 4x2 hr=1 hc=0-1 | Disease
+~FIG 0.72,0.51 | grid of nine close-up photos in three rows: alopecia, psoriasis, folliculitis (scalp/skin)
+~CAP Fig. 1. Image subset
+P The image quantity is different
+H2-3 B. Device
+P The research was conducted on Dell
+ART DOI: http://dx.doi.org
+ART Vol X | Issue Y
+@2
+ART European Journal of Information
+ART RESEARCH ARTICLE
+P can identify complex non-linear
+~FIG 0.28,0.38 | neural network diagram: input image, three convolution + max pooling (dropout 0.3) stages, flatten, fully connected, output
+~CAP Fig. 5. Neural Network Model
+P In this study, CNN is utilized
+P All the resultant 2-D arrays
+P convolutional layers is connected
+H1-2 VI. RESULTS
+P We trained our CNN model
+~CAP TABLE II: HYPERPARAMETERS
+~TABLE 8x2 hr=1 hc=0-1 | Hyperparameters
+~FIG 0.75,0.69 | line chart of training and validation loss over 50 epochs; both fall, training ends near 0.1, validation near 0.35 and stays higher
+~CAP Fig. 6. Training and Validation
+ART DOI: http://dx.doi.org
+ART Vol X | Issue Y

@@ -1,0 +1,39 @@
+title: Logic Mill
+lang: en
+@1
+ART arXiv:2301.00200v1
+H1 Logic Mill – A Knowledge Navigation System
+P Sebastian Erhardt, Mainak Ghosh
+P Abstract—Logic Mill is a scalable
+H2 I. INTRODUCTION
+P There is a growing need for tools
+P We refer to the system described
+P An important problem that needs
+P There are various methods for
+P Therefore we propose Logic Mill
+P In the release version, the system
+~P For helpful comments, we thank
+@2
+P model is already available
+P a) User interfaces: Upon
+P The web application aims
+P The web app auto-generates
+P b) API Functionality: Logic Mill
+~CAP TABLE I: Overview of
+~TABLE 4x3 hr=1 hc=0-1 | Purely database
+H3 A. Retrieval
+P a) Document Retrieval: In many
+P b) Document Search: To conduct
+P c) Encode own documents: The
+P 1) Calculation: Users often
+P a) Calculate Document Similarities
+P b) Calculate Similarities with Own
+H3 B. Nearest Neighbor search
+P a) Database Document Similarity
+P b) Own Document Similarity Search
+H2 V. CONCLUSION AND FUTURE
+P Logic Mill is a novel software
+P Users can leverage the system
+LI retrieve numerical representations
+LI generate numerical representations
+ART 5

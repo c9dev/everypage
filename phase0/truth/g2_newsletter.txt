@@ -1,0 +1,21 @@
+title: Green Lane Garden News
+lang: en
+@1
+H1 Green Lane Garden News
+P Spring 2026, issue 14
+H2 New greenhouse opens
+P After two years of fundraising
+FIG 0.28,0.44 | red house with a dark roof, two trees, sun, grass; the garden/greenhouse on opening day
+CAP The garden on opening day
+P The building has twelve benches
+H2 What it cost
+P The total was 18,400 euros
+H2 Volunteers wanted
+P We need help with watering
+P If you can spare one hour
+H2 Compost update
+P The three new bays are full
+H2 Dates for your diary
+LI 4 May: seed swap
+LI 18 May: pond clean-up
+LI 1 June: open gardens

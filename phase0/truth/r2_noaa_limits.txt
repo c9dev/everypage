@@ -1,0 +1,16 @@
+title: -
+lang: en
+@1
+P information and, if necessary
+CAP Table 1 -- 2024 Fishing Year
+TABLE 22x2 hr=1 hc=0-1 | Stock
+P Note: Minimum fish sizes apply
+CAP Table 2 -- 2024 Fishing Year Cod
+TABLE 5x2 hr=1 hc=0-1 | Permit
+@2
+TABLE 1x2 hr=0 hc=0-1 | Small Vessel Category
+P Table 3 includes the initial
+CAP Table 3 -- Initial Common Pool
+TABLE 16x4 hr=2 hc=1 | Stock
+H1-3 Closed Area II Yellowtail Flounder/Haddock Special Access Program
+P The regulations at § 648.85(b)(vii)

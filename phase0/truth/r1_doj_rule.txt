@@ -1,0 +1,25 @@
+title: -
+lang: en
+@1
+CAP Table 1: Compliance Dates
+TABLE 3x2 hr=1 hc=0-1 | Public entity size
+P In addition, the Department has set forth
+P As will be explained more fully
+@2
+CAP Table 2: 10-Year Average
+TABLE 5x3 hr=1 hc=0-1 | Figure
+H1-2 II. Relationship to Other Laws
+P The ADA and the Department
+P The Department recognizes that
+P Education is another context
+~P 18 42 U.S.C. 12201(a)
+~P 19 42 U.S.C. 12201(b)
+~P 20 42 U.S.C. 12111
+~P 21 See 20 U.S.C. 1412
+@3
+CAP Table 3: Initial Familiarization
+TABLE 8x10 hr=1 hc=0-1 | Cost
+CAP Table 4: Average Annual Cost
+TABLE 7x10 hr=1 hc=0-1 | Cost
+CAP Table 5: Present Value
+TABLE 4x10 hr=1 hc=0-1 | Cost

@@ -1,0 +1,13 @@
+title: Swimming Pool Prices and Hours
+lang: en
+@1
+H1 Swimming Pool Prices and Hours
+H2 Opening hours
+P Hours change on public holidays
+TABLE 4x3 hr=1 hc=0-1 | Day
+H2 Ticket prices
+P All prices are in euros
+TABLE 4x4 hr=1 hc=0-1 | Ticket
+H2 Visitors by season
+TABLE 5x5 hr=2 hc=1 | Season
+P Figures come from the turnstile
